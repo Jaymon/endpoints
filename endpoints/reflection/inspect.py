@@ -776,8 +776,8 @@ class Pathfinder(MethodpathFinder):
         path `/post/` from `post.POST`
     """
     def __init__(self, prefixes=None, **kwargs):
-        super().__init__(prefixes, **kwargs)
         self.find_keys = {}
+        super().__init__(prefixes, **kwargs)
 
     def _get_node_module_item(self, key, **kwargs):
         """Handle normalizing each module key to kebabcase"""
