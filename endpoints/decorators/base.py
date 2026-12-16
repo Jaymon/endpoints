@@ -42,7 +42,7 @@ class ControllerDecorator(Decorator):
         class and decorate those individually with `*args, **kwargs`, so
         this is just a shortcut for decorating all the methods of a certain
         controller (eg, you want all the http methods of the controller
-        clas to have the same auth). This is basically syntactic sugar
+        class to have the same auth). This is basically syntactic sugar
         that makes it a bit easier to decorate all the http methods (eg GET
         and POST) of a controller
         """
